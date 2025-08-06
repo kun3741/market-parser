@@ -1,0 +1,17 @@
+{
+  "name": "lolz-parser",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "kun3741",
+  "license": "ISC",
+  "description": "A Telegram bot for checking LZT.Market account statuses. Automatically verifies if accounts are sold, for sale, or deleted, and generates detailed financial reports with market commission calculations.",
+  "dependencies": {
+    "@lolzteam/sdk": "^0.2.6",
+    "axios": "^1.10.0",
+    "cheerio": "^1.1.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
